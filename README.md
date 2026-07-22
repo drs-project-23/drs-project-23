@@ -3,17 +3,16 @@
 Full Stack Developer passionate about building custom web-based system.
 
 ## 🚀 Skills
+- PHP
+- Codeigniter
+- MySQL
 - JavaScript
 - React
-- Node.js
-- Python
-
-## 📂 Featured Projects
+- TypeScript
+- Laravel
 
 ### Portfolio Website
-<p align="center">
-    <a href="https://portfolio.drs-project-23.com"></a>
-</p>
+https://portfolio.drs-project-23.com
 
 ## 📫 Contact
 - darwinsamas94@gmail.com
