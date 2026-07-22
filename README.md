@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi I'm Darwin 👋
 
-<!--
-**drs-project-23/drs-project-23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Developer passionate about building custom web-based system.
 
-Here are some ideas to get you started:
+## 🚀 Skills
+- JavaScript
+- React
+- Node.js
+- Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Featured Projects
+
+### Portfolio Website
+<p align="center">
+    <a href="https://portfolio.drs-project-23.com"></a>
+</p>
+
+## 📫 Contact
+- darwinsamas94@gmail.com
